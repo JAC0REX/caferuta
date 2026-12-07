@@ -1,0 +1,6 @@
+{
+  "name": "CaféRuta",
+  "description": "Bitácora personal para guardar, calificar y exportar tus cafeterías favoritas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
